@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="530" viewBox="0 0 1200 530" role="img">
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#081426"/>
+    <stop offset="55%" stop-color="#101d35"/>
+    <stop offset="100%" stop-color="#17112f"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#35d6ff"/>
+    <stop offset="52%" stop-color="#7c83ff"/>
+    <stop offset="100%" stop-color="#bd75ff"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#142744" stop-opacity=".96"/>
+    <stop offset="100%" stop-color="#111a31" stop-opacity=".96"/>
+  </linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#8bb8df" stroke-opacity=".08" stroke-width="1"/>
+  </pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="5" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <style>
+    .eyebrow{font:600 13px 'Segoe UI',Arial,sans-serif;letter-spacing:3px;fill:#70dcff}
+    .heading{font:700 34px 'Segoe UI',Arial,sans-serif;fill:#f4f8ff}
+    .sub{font:400 16px 'Segoe UI',Arial,sans-serif;fill:#aebed5}
+    .label{font:600 13px 'Segoe UI',Arial,sans-serif;letter-spacing:1.4px;fill:#83dfff}
+    .body{font:400 15px 'Segoe UI',Arial,sans-serif;fill:#d4deed}
+    .muted{font:400 13px 'Segoe UI',Arial,sans-serif;fill:#8ea2bd}
+    .value{font:700 24px 'Segoe UI',Arial,sans-serif;fill:#f4f8ff}
+    .card{fill:url(#panel);stroke:#294565;stroke-width:1}
+    .line{stroke:url(#accent);stroke-width:3;stroke-linecap:round}
+  </style>
+</defs>
+
+<rect width="1200" height="530" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="530" rx="22" fill="url(#grid)"/>
+<circle cx="1110" cy="40" r="170" fill="#6f73ff" opacity=".08"/>
+<circle cx="1160" cy="510" r="130" fill="#27d7ff" opacity=".06"/>
+
+<text x="55" y="58" class="eyebrow">03 / SELECTED WORK</text>
+<text x="55" y="103" class="heading">Projects across software & emerging tech</text>
+<g transform="translate(55 140)">
+  <rect width="340" height="205" rx="15" class="card"/>
+  <text x="22" y="38" class="label">01 / COMPUTER VISION</text>
+  <text x="22" y="82" class="heading" font-size="25">CleanTech AI</text>
+  <text x="22" y="117" class="body">Waste detection & classification</text>
+  <text x="22" y="146" class="muted">Python · YOLOv8 · PyTorch · FastAPI</text>
+  <path d="M22 176H310" class="line"/>
+</g>
+<g transform="translate(430 140)">
+  <rect width="340" height="205" rx="15" class="card"/>
+  <text x="22" y="38" class="label">02 / FULL-STACK</text>
+  <text x="22" y="82" class="heading" font-size="25">Travax</text>
+  <text x="22" y="117" class="body">AI-assisted travel booking platform</text>
+  <text x="22" y="146" class="muted">Node · Express · MongoDB · EJS</text>
+  <path d="M22 176H310" class="line"/>
+</g>
+<g transform="translate(805 140)">
+  <rect width="340" height="205" rx="15" class="card"/>
+  <text x="22" y="38" class="label">03 / RECRUITMENT TECH</text>
+  <text x="22" y="82" class="heading" font-size="25">InternPilot</text>
+  <text x="22" y="117" class="body">Internship recruitment platform</text>
+  <text x="22" y="146" class="muted">Node · Express · MongoDB · OAuth</text>
+  <path d="M22 176H310" class="line"/>
+</g>
+<g transform="translate(245 365)">
+  <rect width="340" height="120" rx="15" class="card"/>
+  <text x="22" y="37" class="label">04 / IMMERSIVE TECHNOLOGY</text>
+  <text x="22" y="75" font-size="24" font-weight="700" fill="#f4f8ff" font-family="Segoe UI,Arial">MetaCity</text>
+  <text x="22" y="101" class="muted">Unity · C# · Virtual smart city</text>
+</g>
+<g transform="translate(615 365)">
+  <rect width="340" height="120" rx="15" class="card"/>
+  <text x="22" y="37" class="label">05 / AUGMENTED REALITY</text>
+  <text x="22" y="75" font-size="24" font-weight="700" fill="#f4f8ff" font-family="Segoe UI,Arial">AR Business Card</text>
+  <text x="22" y="101" class="muted">Unity · AR interaction</text>
+</g>
+
+</svg>
