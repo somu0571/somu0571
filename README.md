@@ -1,246 +1,86 @@
-# Hi 👋, I'm Somsubhra Chatterjee
+# SOMSUBHRA CHATTERJEE
 
-<h3 align="center">
-🚀 Software Developer | AI/ML Enthusiast | AR/VR Explorer | Open Source Contributor
-</h3>
+\<p align="center">   \<img src="./assets/hero.svg?v=1" width="100%" alt="Somsubhra Chatterjee — Developer Profile" /> \</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Software+Developer;AI%2FML+Enthusiast;AR%2FVR+Developer;Open+Source+Contributor;Building+Projects+That+Matter" />
-</p>
+\<p align="center">   \<a href="[https://github.com/somu0571](https://github.com/somu0571)">GitHub\</a>   \&nbsp;•\&nbsp;   \<a href="[https://linkedin.com/in/somsubhra-chatterjee-793714357](https://linkedin.com/in/somsubhra-chatterjee-793714357)">LinkedIn\</a>   \&nbsp;•\&nbsp;   \<a href="mailto\:somcha2006\@gmail.com">Email\</a> \</p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=somu0571&label=Profile+Views&color=0e75b6&style=flat" />
-</p>
+\<!-- ABOUT ME SECTION -->
 
----
+\<p align="center">   \<img src="./assets/about.svg?v=1" width="100%" alt="About Somsubhra Chatterjee" /> \</p> \<!-- END ABOUT ME SECTION -->
 
-## 👨‍💻 About Me
+\<!-- PROFILE SNAPSHOT -->
 
-🎓 Second-Year B.Tech Computer Science Engineering Student
-
-💡 Passionate about building innovative software solutions and solving real-world problems through technology.
-
-🔭 Currently exploring Full-Stack Development, Artificial Intelligence, and immersive AR/VR experiences.
-
-🌱 Continuously learning:
-
-* Data Structures & Algorithms
-* MERN Stack Development
-* Machine Learning
-* Advanced JavaScript
-* System Design Fundamentals
-
-⚡ Strong believer in learning by building, contributing, and collaborating.
+\<p align="center">   \<img src="./assets/profile_snapshot.svg?v=1" width="100%" alt="Somsubhra Chatterjee — Profile Snapshot" /> \</p> \<!-- END PROFILE SNAPSHOT -->
 
 ---
 
-## 🏆 Achievements
+## 01 / ALL PROJECTS
 
-* 🥇 1st Position – VR Application Development Competition
-* 🎯 Finalist – National Level 24-Hour Hackathon (IBH'26)
-* 🚀 Contributor – GirlScript Summer of Code 2026
-* 🔥 Power Contributor Badge Holder
-* 💡 Smart India Hackathon Internal Round Participant
-* 📌 19+ Pull Requests Merged
-* 💯 100% Attendance Award
+\<p align="center">   \<img src="./assets/all_work_repositories.svg?v=1" width="100%" alt="Somsubhra Chatterjee — All Projects" /> \</p>
 
----
+The visual index highlights my major projects. Explore the repositories below.
 
-## 🛠️ Tech Stack
-
-### Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,python,javascript,html,css" />
-</p>
-
-### Full Stack Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,bootstrap" />
-</p>
-
-### AI / ML
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
-</p>
-
-### AR / VR & Design
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,arduino,figma,ps,ai" />
-</p>
-
-### Tools & Platforms
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+| Project                                                                                          | Focus                                                      |
+| ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------- |
+| [CleanTech AI](https://github.com/somu0571/CleanTech---AI-Powered-Smart-Waste-Management-System) | AI-powered waste detection and classification using YOLOv8 |
+| [Travax](https://github.com/somu0571)                                                            | AI-powered full-stack travel booking platform              |
+| [InternPilot](https://github.com/somu0571)                                                       | Multi-role internship recruitment and management platform  |
+| [MetaCity](https://github.com/somu0571/MetaCity---A-Concept-of-Metaverse-in-Virtual-Reality-VR-) | Unity-based virtual smart city and immersive VR            |
+| [AR Business Card](https://github.com/somu0571/Augmented-Reality-AR-Business-Card)               | Interactive Augmented Reality experience                   |
 
 ---
 
-## 🚀 Featured Projects
+## 02 / EXPERIENCE & COMMUNITY
 
-### ♻️ CleanTech – AI-Powered Smart Waste Management System
+\<p align="center">   \<img src="./assets/experience_community.svg?v=1" width="100%" alt="Somsubhra Chatterjee — Experience and Community" /> \</p>
 
-* Developed an AI-powered waste classification system using Machine Learning.
-* Promotes sustainable waste management through intelligent categorization.
-* Integrated AI concepts with full-stack web technologies.
+### Professional Experience
 
-🔗 Repository:
-https://github.com/somu0571/CleanTech---AI-Powered-Smart-Waste-Management-System
+**Software Developer Intern — SRJS Technologies Pvt. Ltd.**
 
----
+`August 2026 – Present`
 
-### 📇 AR Business Card
+- Contributing to Stock8, a voice-powered inventory management and POS application.
+- Developing cross-platform applications using React Native and Expo.
+- Integrating FastAPI backend services and Firebase.
+- Participating in feature development, debugging and code reviews.
 
-* Interactive Augmented Reality business card experience.
-* Built using Unity and AR technologies.
-* Provides immersive and engaging digital interactions.
+**Technical Lead — GitHub Club, Sharda University**
 
-🔗 Repository:
-https://github.com/somu0571/Augmented-Reality-AR-Business-Card
+`September 2026 – Present`
 
----
+- Leading technical initiatives and developer community activities.
+- Developed the START2CODE event platform with a real-time leaderboard.
+- Supported 200+ registrations and 150+ attendees.
+- Served as Lead Maintainer for InternPilot.
 
-### 🌐 MetaCity – Virtual Reality Metaverse Concept
+### Achievements
 
-* Designed an immersive virtual city experience in VR.
-* Demonstrates metaverse concepts through Unity development.
-* Focused on exploration, interaction, and smart-city visualization.
-
-🔗 Repository:
-https://github.com/somu0571/MetaCity---A-Concept-of-Metaverse-in-Virtual-Reality-VR-
-
----
-
-## 📈 Open Source Contributions
-
-* 🚀 Active Open Source Contributor
-* 📌 19+ Pull Requests Merged
-* 🌱 Contributor in GirlScript Summer of Code 2026
-* 🔥 Power Contributor Badge Holder
-
-### Major Open Source Contributions
-
-#### 🚀 Checkora
-
-* Contributed to feature development, UI enhancements, and code quality improvements.
-* Collaborated with maintainers to improve project functionality and user experience.
-
-#### 🎟️ Eventra
-
-* Worked on frontend enhancements, bug fixes, and performance improvements.
-* Improved maintainability and usability across multiple components.
-
-#### 🌐 100_days_100_web_project
-
-* Contributed web development projects and feature improvements.
-* Assisted in issue resolution and project enhancement.
-
-#### 📚 DevPath
-
-* Worked on frontend development and user experience improvements.
-* Contributed to accessibility and interface enhancements.
-
-#### 🤖 Story Spark AI
-
-* Contributed to AI-focused features and project development.
-* Enhanced functionality through collaborative open-source contributions.
+- Top 10 Team — Sankalp Ideathon 2026, NIT Delhi.
+- 1st Position — VR Application Development, Sharda University.
+- Top 100 Finalist — Innovate Bharat Hackathon 2026.
+- Top 3 Contributor — GirlScript Summer of Code 2026.
+- 19+ merged PRs and 6,140+ contribution points.
+- Smart India Hackathon 2025 & 2026 Internal Round Participant.
 
 ---
 
-## 🚧 Currently Building
+## 03 / TECHNOLOGY STACK
 
-* 🤖 AI-Powered Applications
-* 🌐 MERN Stack Projects
-* 🥽 Interactive AR/VR Experiences
-* 🚀 Open Source Contributions
-* 📚 DSA & Competitive Programming Skills
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=java,javascript,python,c,html,css,react,nodejs,express,mongodb,mysql,fastapi,pytorch,opencv,unity,cs,git,github,firebase&perline=9](https://skillicons.dev/icons?i=java,javascript,python,c,html,css,react,nodejs,express,mongodb,mysql,fastapi,pytorch,opencv,unity,cs,git,github,firebase\&perline=9)" /> \</p>
+
+**Core Areas:** Full-Stack Development • AI/ML • Computer Vision • AR/VR • IoT • Edge AI
 
 ---
 
-## 📊 GitHub Statistics
+## 04 / LET'S CONNECT
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=somu0571&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=somu0571&layout=compact&theme=tokyonight" />
-</p>
+\<p align="center">   \<img src="./assets/connect.svg?v=1" width="100%" alt="Somsubhra Chatterjee — Let's Connect" /> \</p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=somu0571&theme=tokyonight" />
-</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/somsubhra-chatterjee-793714357](https://www.linkedin.com/in/somsubhra-chatterjee-793714357)">LinkedIn\</a>   \&nbsp;•\&nbsp;   \<a href="mailto\:somcha2006\@gmail.com">Email\</a>   \&nbsp;•\&nbsp;   \<a href="[https://github.com/somu0571](https://github.com/somu0571)">GitHub\</a>   \&nbsp;•\&nbsp;   \<a href="[https://twitter.com/somsubhra_0571](https://twitter.com/somsubhra_0571)">Twitter\</a> \</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=somu0571&theme=tokyo-night" />
+\<p align="center">   \<sub>Open to building, collaborating and learning together.\</sub>   \<br/>   BUILD. LEARN. INNOVATE. REPEAT. \</p>
 
----
-
-## 💬 Ask Me About
-
-* Artificial Intelligence & Machine Learning
-* AR/VR Development
-* React & JavaScript
-* Open Source Contributions
-* Hackathons & Innovation
-* Full-Stack Development
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://linkedin.com/in/somsubhra-chatterjee-793714357">
-<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
-</a>
-
-<a href="https://twitter.com/somsubhra_0571">
-<img src="https://skillicons.dev/icons?i=twitter" height="45"/>
-</a>
-
-<a href="https://www.instagram.com/somsubhra.cjee/">
-<img src="https://skillicons.dev/icons?i=instagram" height="45"/>
-</a>
-
-<a href="https://github.com/somu0571">
-<img src="https://skillicons.dev/icons?i=github" height="45"/>
-</a>
-
-</p>
-
----
-
-## 📫 Contact Me
-
-📧 **Email:** [somcha2006@gmail.com](mailto:somcha2006@gmail.com)
-
-💼 **LinkedIn:**
-https://linkedin.com/in/somsubhra-chatterjee-793714357
-
-🐙 **GitHub:**
-https://github.com/somu0571
-
----
-
-## 🤝 Let's Collaborate
-
-I'm always excited to collaborate on:
-
-* Open Source Projects
-* AI/ML Applications
-* Full-Stack Web Development
-* AR/VR Experiences
-* Student Innovation Projects
-* Hackathons & Technical Communities
-
-Feel free to connect and build something impactful together!
-
----
-
-<p align="center">
-  ⭐ <b>Code. Create. Innovate. Repeat.</b>
-</p>
 
 
 
