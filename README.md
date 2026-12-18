@@ -109,12 +109,6 @@ Hi, I'm **Somsubhra Chatterjee**, a Computer Science undergraduate at Sharda Uni
 - Developing application features and integrating backend services.
 - Working with Firebase and GitHub workflows.
 
-**WordPress Web Development Intern — EvePages**
-`December 2026 – Present`
-
-- Working on WordPress website development.
-- Exploring website customization and development workflows.
-
 **Technical Lead — GitHub Club, Sharda University**
 `September 2026 – Present`
 
